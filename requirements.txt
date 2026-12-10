@@ -1,0 +1,4 @@
+websockets>=15
+python-dotenv>=1.0
+# live mode only:
+# polymarket-client>=0.21
